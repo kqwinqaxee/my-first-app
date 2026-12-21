@@ -28,10 +28,10 @@ if "ans10_val" not in st.session_state:
 
 
 def reset_game():
-    st.session_state.ans1_val = ""  # เคลียร์ค่าช่องข้อ 1
-    st.session_state.ans2_val = ""  # เคลียร์ค่าช่องข้อ 2
-    st.session_state.start = time.time()  # เริ่มเวลาใหม่
-    st.session_state.is_ended = False  # ปิด Dialog
+    for i in range(1, 11):
+        st.session_state[f"ans{i}_val"] = ""
+    st.session_state.start = time.time()
+    st.session_state.is_ended = False
 
 
 
@@ -42,6 +42,14 @@ def show_result_dialog(ans1, ans2):
 
     u_ans1 = ans1.strip().lower()
     u_ans2 = ans2.strip().lower()
+    u_ans3 = ans3.strip().lower()
+    u_ans4 = ans4.strip().lower()
+    u_ans5 = ans5.strip().lower()
+    u_ans6 = ans6.strip().lower()
+    u_ans7 = ans7.strip().lower()
+    u_ans8 = ans8.strip().lower()
+    u_ans9 = ans9.strip().lower()
+    u_ans10 = ans10.strip().lower()
 
     # ตรวจข้อ 1
     if u_ans1 == "apple":
@@ -157,28 +165,34 @@ ans6 = st.text_input(
 )
 
 ans7 = st.text_input(
-    "ข้อ 7:  `Glasses `. 👓 ",
+    "ข้อ 7: She wears   `G _ _ _ es`to read. 👓 ",
     value=st.session_state.ans7_val,
 )
 
 ans8 = st.text_input(
-    "ข้อ 8:  `Bulb `.💡  ",
+    "ข้อ 8: He changed the broken light`B_ _ b `.💡  ",
     value=st.session_state.ans8_val,
 )
 ans9 = st.text_input(
-    "ข้อ 9:  `Balloon`. 🎈 ",
+    "ข้อ 9: The boy holds a red `B _ _ _ _ _ n`. 🎈 ",
     value=st.session_state.ans9_val,
 )
 ans10 = st.text_input(
-    "ข้อ 10:  `Gift `. 🎁 ",
+    "ข้อ 10: She opened a big `G _ f _ `. 🎁 ",
     value=st.session_state.ans10_val,
 )
 
 # อัปเดตค่าล่าสุดเข้าตัวแปร
 st.session_state.ans1_val = ans1
 st.session_state.ans2_val = ans2
-
-# ✏️ [พื้นที่สำหรับนักเรียน]: เพิ่มข้อ 3, 4 ตรงนี้
+st.session_state.ans3_val = ans3
+st.session_state.ans4_val = ans4
+st.session_state.ans5_val = ans5
+st.session_state.ans6_val = ans6
+st.session_state.ans7_val = ans7
+st.session_state.ans8_val = ans8
+st.session_state.ans9_val = ans9
+st.session_state.ans10_val = ans10
 
 
 # 4. ปุ่มส่งคำตอบ
@@ -192,7 +206,8 @@ if "start" in st.session_state and not st.session_state.get("is_ended", False):
 
 # 5. แสดง Dialog ผลลัพธ์
 if st.session_state.get("is_ended", False):
-    show_result_dialog(ans1, ans2)
+    answers = [st.session_state[f"ans{i}_val"] for i in range(1, 11)]
+    show_result_dialog(*answers)
 
 st.divider()
 st.write("นางสาวกวินปวีณ์ ปราณี เลขที่ 9 ม.4/5")
