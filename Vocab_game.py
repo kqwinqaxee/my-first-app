@@ -8,6 +8,23 @@ if "ans1_val" not in st.session_state:
     st.session_state.ans1_val = ""
 if "ans2_val" not in st.session_state:
     st.session_state.ans2_val = ""
+if "ans3_val" not in st.session_state:
+    st.session_state.ans2_val = ""
+if "ans4_val" not in st.session_state:
+    st.session_state.ans2_val = ""
+if "ans5_val" not in st.session_state:
+    st.session_state.ans2_val = ""
+if "ans6_val" not in st.session_state:
+    st.session_state.ans2_val = ""
+
+if "ans7_val" not in st.session_state:
+    st.session_state.ans2_val = ""
+if "ans8_val" not in st.session_state:
+    st.session_state.ans2_val = ""
+if "ans9_val" not in st.session_state:
+    st.session_state.ans2_val = ""
+if "ans10_val" not in st.session_state:
+    st.session_state.ans2_val = ""
 
 
 def reset_game():
@@ -36,23 +53,70 @@ def show_result_dialog(ans1, ans2):
     # ตรวจข้อ 2
     if u_ans2 == "fish":
         st.success("✅ ข้อ 2: ถูกต้อง")
-        score += 1
+       score += 1
     else:
         st.error(f"❌ ข้อ 2: ยังไม่ถูกต้อง (คุณตอบ '{u_ans2}')")
 
-    # ✏️ [พื้นที่สำหรับนักเรียน]: เพิ่มตรวจข้อ 3, 4 ตรงนี้
+    if u_ans3 == "Ruler"
+        st.success("✅ ข้อ 3: ถูกต้อง")
+    else:
+    st.error(f"❌ ข้อ 3: ยังไม่ถูกต้อง (คุณตอบ '{u_ans3}')")
+    score += 1
 
-    st.info(f"🏆 ได้คะแนนรวม: {score} คะแนน")
+ if u_ans4 == "Backpack"
+        st.success("✅ ข้อ 4: ถูกต้อง")
+    else:
+    st.error(f"❌ ข้อ 4: ยังไม่ถูกต้อง (คุณตอบ '{u_ans4}')")
+    score += 1
 
-    if score == 2:
+ if u_ans5 == "Cherry"
+        st.success("✅ ข้อ 5: ถูกต้อง")
+    else:
+    st.error(f"❌ ข้อ 5: ยังไม่ถูกต้อง (คุณตอบ '{u_ans5}')")
+    score += 1
+
+if u_ans6 == "Scissors"
+        st.success("✅ ข้อ 6: ถูกต้อง")
+    else:
+    st.error(f"❌ ข้อ 6: ยังไม่ถูกต้อง (คุณตอบ '{u_ans6}')")
+    score += 1
+    
+
+ if u_ans7 == "Glasses"
+        st.success("✅ ข้อ 7: ถูกต้อง")
+    else:
+    st.error(f"❌ ข้อ 7: ยังไม่ถูกต้อง (คุณตอบ '{u_ans7}')")
+    score += 1
+
+ if u_ans8 == "Bulb"
+        st.success("✅ ข้อ 8: ถูกต้อง")
+    else:
+    st.error(f"❌ ข้อ 8: ยังไม่ถูกต้อง (คุณตอบ '{u_ans8}')")
+    score += 1
+
+ if u_ans9 == "Balloon"
+        st.success("✅ ข้อ 9: ถูกต้อง")
+    else:
+    st.error(f"❌ ข้อ 9: ยังไม่ถูกต้อง (คุณตอบ '{u_ans9}')")
+    score += 1
+
+ if u_ans10 == "Gift"
+        st.success("✅ ข้อ 10: ถูกต้อง")
+    else:
+    st.error(f"❌ ข้อ 10: ยังไม่ถูกต้อง (คุณตอบ '{u_ans10}')")
+    score += 1
+        
+st.info(f"🏆 ได้คะแนนรวม: {score} คะแนน")
+    if score == 10:
         st.success("🎉 You win!")
     else:
         st.error("💀 You lose!")
+        
 st.button("🎮 เริ่มเล่นเกม", on_click=reset_game)
 
 # 2. แถบแสดงเวลานับถอยหลัง
 if "start" in st.session_state and not st.session_state.get("is_ended", False):
-    time_left = int(30 - (time.time() - st.session_state.start))
+    time_left = int(120 - (time.time() - st.session_state.start))
 
     if time_left > 0:
         st.error(f"⏳ เหลือเวลา: {time_left} วินาที")
@@ -70,6 +134,44 @@ ans1 = st.text_input(
 ans2 = st.text_input(
     "ข้อ 2: Cats love to eat `f _ s h`. 🐟",
     value=st.session_state.ans2_val,
+)
+
+ans3 = st.text_input(
+    "ข้อ 3: I need to buy `r_ l _r`.  📏",
+    value=st.session_state.ans3_val,
+)
+
+ans4 = st.text_input(
+    "ข้อ 4: Where is the ` B _ _ _ _ _ ck`. 🎒 ",
+    value=st.session_state.ans4_val,
+)
+
+ans5 = st.text_input(
+    "ข้อ 5: Your sister name is `C_ _ _ _y`. 🍒 ",
+    value=st.session_state.ans5_val,
+)
+
+ans6 = st.text_input(
+    "ข้อ 6: I use to cut paper is `S_ _ _ _ _ _s `. ✂️ ",
+    value=st.session_state.ans6_val,
+)
+
+ans7 = st.text_input(
+    "ข้อ 7:  `Glasses `. 👓 ",
+    value=st.session_state.ans7_val,
+)
+
+ans8 = st.text_input(
+    "ข้อ 8:  `Bulb `.💡  ",
+    value=st.session_state.ans8_val,
+)
+ans9 = st.text_input(
+    "ข้อ 9:  `Balloon`. 🎈 ",
+    value=st.session_state.ans9_val,
+)
+ans10 = st.text_input(
+    "ข้อ 10:  `Gift `. 🎁 ",
+    value=st.session_state.ans10_val,
 )
 
 # อัปเดตค่าล่าสุดเข้าตัวแปร
