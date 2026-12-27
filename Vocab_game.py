@@ -117,9 +117,9 @@ def show_result_dialog(ans1, ans2ans3, ans4, ans5,
         
 st.info(f"🏆 ได้คะแนนรวม: {score} คะแนน")
 
-    if score == 10:
+if score == 10:
         st.success("🎉 You win!")
-    else:
+else:
         st.error("💀 You lose!")
         
 st.button("🎮 เริ่มเล่นเกม", on_click=reset_game)
