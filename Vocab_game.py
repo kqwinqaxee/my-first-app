@@ -35,7 +35,7 @@ def reset_game():
 
 
 @st.dialog("📊 สรุปผลการเล่นเกม")
-def show_result_dialog(ans1, ans2ans3, ans4, ans5,
+def show_result_dialog(ans1, ans2, ans3, ans4, ans5,
                        ans6, ans7, ans8, ans9, ans10):
     st.balloons()
     score = 0
@@ -65,61 +65,67 @@ def show_result_dialog(ans1, ans2ans3, ans4, ans5,
     else:
         st.error(f"❌ ข้อ 2: ยังไม่ถูกต้อง (คุณตอบ '{u_ans2}')")
 
-    if u_ans3 == "Ruler":
+    # ตรวจข้อ 3
+    if u_ans3 == "ruler":
         st.success("✅ ข้อ 3: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 3: ยังไม่ถูกต้อง (คุณตอบ '{u_ans3}')")
 
-
-    if u_ans4 == "Backpack":
+    # ตรวจข้อ 4
+    if u_ans4 == "backpack":
         st.success("✅ ข้อ 4: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 4: ยังไม่ถูกต้อง (คุณตอบ '{u_ans4}')")
 
-    if u_ans5 == "Cherry":
+    # ตรวจข้อ 5
+    if u_ans5 == "cherry":
         st.success("✅ ข้อ 5: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 5: ยังไม่ถูกต้อง (คุณตอบ '{u_ans5}')")
 
-    if u_ans6 == "Scissors":
+    # ตรวจข้อ 6
+    if u_ans6 == "scissors":
         st.success("✅ ข้อ 6: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 6: ยังไม่ถูกต้อง (คุณตอบ '{u_ans6}')")
-    
 
-    if u_ans7 == "Glasses":
+    # ตรวจข้อ 7
+    if u_ans7 == "glasses":
         st.success("✅ ข้อ 7: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 7: ยังไม่ถูกต้อง (คุณตอบ '{u_ans7}')")
 
-    if u_ans8 == "Bulb":
+    # ตรวจข้อ 8
+    if u_ans8 == "bulb":
         st.success("✅ ข้อ 8: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 8: ยังไม่ถูกต้อง (คุณตอบ '{u_ans8}')")
 
-    if u_ans9 == "Balloon":
+    # ตรวจข้อ 9
+    if u_ans9 == "balloon":
         st.success("✅ ข้อ 9: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 9: ยังไม่ถูกต้อง (คุณตอบ '{u_ans9}')")
 
-    if u_ans10 == "Gift":
+    # ตรวจข้อ 10
+    if u_ans10 == "gift":
         st.success("✅ ข้อ 10: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 10: ยังไม่ถูกต้อง (คุณตอบ '{u_ans10}')")
-        
-st.info(f"🏆 ได้คะแนนรวม: {score} คะแนน")
 
-if score == 10:
+    st.info(f"🏆 ได้คะแนนรวม: {score} คะแนน")
+
+    if score == 10:
         st.success("🎉 You win!")
-else:
+    else:
         st.error("💀 You lose!")
         
 st.button("🎮 เริ่มเล่นเกม", on_click=reset_game)
