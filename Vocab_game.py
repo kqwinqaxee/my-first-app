@@ -9,22 +9,21 @@ if "ans1_val" not in st.session_state:
 if "ans2_val" not in st.session_state:
     st.session_state.ans2_val = ""
 if "ans3_val" not in st.session_state:
-    st.session_state.ans2_val = ""
+    st.session_state.ans3_val = ""
 if "ans4_val" not in st.session_state:
-    st.session_state.ans2_val = ""
+    st.session_state.ans4_val = ""
 if "ans5_val" not in st.session_state:
-    st.session_state.ans2_val = ""
+    st.session_state.ans5_val = ""
 if "ans6_val" not in st.session_state:
-    st.session_state.ans2_val = ""
-
+    st.session_state.ans6_val = ""
 if "ans7_val" not in st.session_state:
-    st.session_state.ans2_val = ""
+    st.session_state.ans7_val = ""
 if "ans8_val" not in st.session_state:
-    st.session_state.ans2_val = ""
+    st.session_state.ans8_val = ""
 if "ans9_val" not in st.session_state:
-    st.session_state.ans2_val = ""
+    st.session_state.ans9_val = ""
 if "ans10_val" not in st.session_state:
-    st.session_state.ans2_val = ""
+    st.session_state.ans10_val = ""
 
 
 def reset_game():
@@ -208,7 +207,7 @@ if "start" in st.session_state and not st.session_state.get("is_ended", False):
 
 # 5. แสดง Dialog ผลลัพธ์
 if st.session_state.get("is_ended", False):
-    answers = [st.session_state[f"ans{i}_val"] for i in range(1, 10)]
+    answers = [st.session_state[f"ans{i}_val"] for i in range(1, 11)]
     show_result_dialog(*answers)
 
 st.divider()
