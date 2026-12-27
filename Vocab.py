@@ -100,4 +100,4 @@ if st.session_state.get("is_ended", False):
 
 st.divider()
 
-st.write("นางสาวดีใจ ยิ้มแย้ม เลขที่ 5 ม.4/5")
+st.write("นางสาวกวินปวีณ์  ปราณี เลขที่ 9 ม.4/5")
