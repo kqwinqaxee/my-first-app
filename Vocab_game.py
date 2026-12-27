@@ -72,44 +72,44 @@ def show_result_dialog(ans1, ans2ans3, ans4, ans5,
         st.error(f"❌ ข้อ 3: ยังไม่ถูกต้อง (คุณตอบ '{u_ans3}')")
 
 
- if u_ans4 == "Backpack":
+    if u_ans4 == "Backpack":
         st.success("✅ ข้อ 4: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 4: ยังไม่ถูกต้อง (คุณตอบ '{u_ans4}')")
 
- if u_ans5 == "Cherry":
+    if u_ans5 == "Cherry":
         st.success("✅ ข้อ 5: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 5: ยังไม่ถูกต้อง (คุณตอบ '{u_ans5}')")
 
-if u_ans6 == "Scissors":
+    if u_ans6 == "Scissors":
         st.success("✅ ข้อ 6: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 6: ยังไม่ถูกต้อง (คุณตอบ '{u_ans6}')")
     
 
- if u_ans7 == "Glasses":
+    if u_ans7 == "Glasses":
         st.success("✅ ข้อ 7: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 7: ยังไม่ถูกต้อง (คุณตอบ '{u_ans7}')")
 
- if u_ans8 == "Bulb":
+    if u_ans8 == "Bulb":
         st.success("✅ ข้อ 8: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 8: ยังไม่ถูกต้อง (คุณตอบ '{u_ans8}')")
 
- if u_ans9 == "Balloon":
+    if u_ans9 == "Balloon":
         st.success("✅ ข้อ 9: ถูกต้อง")
         score += 1
     else:
         st.error(f"❌ ข้อ 9: ยังไม่ถูกต้อง (คุณตอบ '{u_ans9}')")
 
- if u_ans10 == "Gift":
+    if u_ans10 == "Gift":
         st.success("✅ ข้อ 10: ถูกต้อง")
         score += 1
     else:
