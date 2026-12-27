@@ -36,7 +36,8 @@ def reset_game():
 
 
 @st.dialog("📊 สรุปผลการเล่นเกม")
-def show_result_dialog(ans1, ans2):
+def show_result_dialog(ans1, ans2ans3, ans4, ans5,
+                       ans6, ans7, ans8, ans9, ans10):
     st.balloons()
     score = 0
 
@@ -207,7 +208,7 @@ if "start" in st.session_state and not st.session_state.get("is_ended", False):
 
 # 5. แสดง Dialog ผลลัพธ์
 if st.session_state.get("is_ended", False):
-    answers = [st.session_state[f"ans{i}_val"] for i in range(1, 11)]
+    answers = [st.session_state[f"ans{i}_val"] for i in range(1, 10)]
     show_result_dialog(*answers)
 
 st.divider()
